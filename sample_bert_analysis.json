@@ -1,0 +1,58 @@
+[
+  {
+    "user_input": "I need a smartphone with good camera for photography, budget around 50k",
+    "bert_analysis": {
+      "category": "Smartphones",
+      "key_features": [
+        "camera",
+        "photography"
+      ],
+      "budget_range": "45000-55000",
+      "importance_scores": {
+        "camera": 0.95,
+        "budget": 0.85,
+        "brand": 0.3,
+        "battery": 0.4,
+        "display": 0.5
+      }
+    }
+  },
+  {
+    "user_input": "Looking for a gaming laptop with RTX graphics, prefer 16GB RAM",
+    "bert_analysis": {
+      "category": "Laptops",
+      "key_features": [
+        "gaming",
+        "RTX graphics",
+        "16GB RAM"
+      ],
+      "budget_range": "80000-150000",
+      "importance_scores": {
+        "processor": 0.9,
+        "ram": 0.8,
+        "graphics": 0.95,
+        "display": 0.7,
+        "battery": 0.4
+      }
+    }
+  },
+  {
+    "user_input": "Want wireless headphones for music, noise cancellation important",
+    "bert_analysis": {
+      "category": "Headphones",
+      "key_features": [
+        "wireless",
+        "noise cancellation",
+        "music"
+      ],
+      "budget_range": "15000-35000",
+      "importance_scores": {
+        "sound_quality": 0.9,
+        "noise_cancellation": 0.85,
+        "battery": 0.7,
+        "comfort": 0.6,
+        "brand": 0.5
+      }
+    }
+  }
+]
